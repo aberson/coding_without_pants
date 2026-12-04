@@ -1,5 +1,6 @@
 [project]
 name = "cwp"
+license = "MIT"
 description = "Coding without Pants — one CLI, two loops: the Channel Loop and the Pantsless Build."
 readme = "README.md"
 requires-python = ">=3.12"
@@ -7,7 +8,7 @@ dynamic = ["version"]
 dependencies = [
     "tomli-w>=1.1",
     # RUNTIME deps, not dev: capture.py imports faster_whisper inside `cwp capture`,
-    # and verify.py imports playwright inside `cwp build` (plan.md §2). NEVER imported
+    # and verify.py imports playwright inside `cwp build` (docs/plans/master_plan.md §2). NEVER imported
     # at module top — lazy imports inside subcommand handlers only.
     "faster-whisper>=1.1",
     "playwright>=1.49",
